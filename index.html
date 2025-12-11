@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Synthesizer | Coding Jasim</title>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🎙️ Multi-Language Voice Synthesizer</h1>
+        <textarea id="text-input" placeholder="Enter text to speak here..."></textarea>
+
+        <div class="controls">
+            <div class="control-group">
+                <label for="language-select">Select Language</label>
+                <select id="language-select"></select>
+            </div>
+            <div class="control-group">
+                <label for="voice-select">Select Voice</label>
+                <select id="voice-select"></select>
+            </div>
+        </div>
+
+        <button id="speak-button" disabled>Speak</button>
+
+        <div class="debug-panel">
+            <div id="log-output"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
